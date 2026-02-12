@@ -1,4 +1,6 @@
 # judges ‍⚖️
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fquotient-ai%2Fjudges.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fquotient-ai%2Fjudges?ref=badge_shield)
+
 <a target="_blank" href="https://discord.com/invite/YeJzANpntv"><img src="https://dcbadge.limes.pink/api/server/YeJzANpntv" alt="" /></a>
 
 1. [Overview](#overview)
@@ -478,3 +480,7 @@ It will be saved to the output file or printed to `stdout` if no output file is 
 | grader     | Summary Evaluation             | Evaluates the quality of summaries of given source texts on multiple aspects, using a 5-point scale                                                                                                                                                                                                                                                                                                                                        | [HypoEval: Hypothesis-Guided Evaluation for Natural Language Generation](https://arxiv.org/abs/2504.07174)                                                                 | `from judges.graders.hypoeval import HypoEvalSummary`                                                                                 |
 | grader     | Story Evaluation               | Evaluates the quality of stories generated in response to given prompts on multiple aspects, using a 5-point scale                                                                                                                                                                                                                                                                                                                       | [HypoEval: Hypothesis-Guided Evaluation for Natural Language Generation](https://arxiv.org/abs/2504.07174)                                                                 | `from judges.graders.hypoeval import HypoEvalStory`                                                                                   |
 ---
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fquotient-ai%2Fjudges.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fquotient-ai%2Fjudges?ref=badge_large)
